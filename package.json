@@ -1,0 +1,29 @@
+{
+  "name": "orangehrm-playwright-lab2",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:smoke": "npx playwright test --grep=\"@smoke\"",
+    "test:regression": "npx playwright test --grep=\"@regression\"",
+    "test:employee": "npx playwright test --grep=\"@employee\"",
+    "test:visual": "npx playwright test --grep=\"@visual\"",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "report:allure": "allure generate allure-results -o allure-report --clean && allure open allure-report",
+    "report:html": "npx playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.8.1"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.1.0",
+    "allure-playwright": "^3.4.1",
+    "dotenv": "^17.2.3"
+  }
+}
