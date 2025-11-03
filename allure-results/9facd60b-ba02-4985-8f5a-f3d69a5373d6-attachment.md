@@ -1,0 +1,155 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic:
+    - complementary [ref=e4]:
+      - navigation "Sidepanel" [ref=e5]:
+        - generic [ref=e6]:
+          - link "client brand banner" [ref=e7]:
+            - /url: https://www.orangehrm.com/
+            - img "client brand banner" [ref=e9]
+          - text: 
+        - generic [ref=e10]:
+          - generic [ref=e11]:
+            - generic [ref=e12]:
+              - textbox "Search" [ref=e15]
+              - button "" [ref=e16] [cursor=pointer]:
+                - generic [ref=e17]: 
+            - separator [ref=e18]
+          - list [ref=e19]:
+            - listitem [ref=e20]:
+              - link "Admin" [ref=e21]:
+                - /url: /web/index.php/admin/viewAdminModule
+                - generic [ref=e24]: Admin
+            - listitem [ref=e25]:
+              - link "PIM" [ref=e26]:
+                - /url: /web/index.php/pim/viewPimModule
+                - generic [ref=e40]: PIM
+            - listitem [ref=e41]:
+              - link "Leave" [ref=e42]:
+                - /url: /web/index.php/leave/viewLeaveModule
+                - generic [ref=e45]: Leave
+            - listitem [ref=e46]:
+              - link "Time" [ref=e47]:
+                - /url: /web/index.php/time/viewTimeModule
+                - generic [ref=e53]: Time
+            - listitem [ref=e54]:
+              - link "Recruitment" [ref=e55]:
+                - /url: /web/index.php/recruitment/viewRecruitmentModule
+                - generic [ref=e61]: Recruitment
+            - listitem [ref=e62]:
+              - link "My Info" [ref=e63]:
+                - /url: /web/index.php/pim/viewMyDetails
+                - generic [ref=e69]: My Info
+            - listitem [ref=e70]:
+              - link "Performance" [ref=e71]:
+                - /url: /web/index.php/performance/viewPerformanceModule
+                - generic [ref=e79]: Performance
+            - listitem [ref=e80]:
+              - link "Dashboard" [ref=e81]:
+                - /url: /web/index.php/dashboard/index
+                - generic [ref=e84]: Dashboard
+            - listitem [ref=e85]:
+              - link "Directory" [ref=e86]:
+                - /url: /web/index.php/directory/viewDirectory
+                - generic [ref=e89]: Directory
+            - listitem [ref=e90]:
+              - link "Maintenance" [ref=e91]:
+                - /url: /web/index.php/maintenance/viewMaintenanceModule
+                - generic [ref=e95]: Maintenance
+            - listitem [ref=e96]:
+              - link "Claim" [ref=e97]:
+                - /url: /web/index.php/claim/viewClaimModule
+                - img [ref=e100]
+                - generic [ref=e104]: Claim
+            - listitem [ref=e105]:
+              - link "Buzz" [ref=e106]:
+                - /url: /web/index.php/buzz/viewBuzz
+                - generic [ref=e109]: Buzz
+    - banner [ref=e110]:
+      - generic [ref=e111]:
+        - generic [ref=e112]:
+          - text: 
+          - heading "Leave" [level=6] [ref=e114]
+        - link "Upgrade" [ref=e116]:
+          - /url: https://orangehrm.com/open-source/upgrade-to-advanced
+          - button "Upgrade" [ref=e117] [cursor=pointer]: Upgrade
+        - list [ref=e123]:
+          - listitem [ref=e124]:
+            - generic [ref=e125] [cursor=pointer]:
+              - img "profile picture" [ref=e126]
+              - paragraph [ref=e127]: Christine Maxwell
+              - generic [ref=e128]: 
+      - navigation "Topbar Menu" [ref=e130]:
+        - list [ref=e131]:
+          - listitem [ref=e132] [cursor=pointer]:
+            - link "Apply" [ref=e133]:
+              - /url: "#"
+          - listitem [ref=e134] [cursor=pointer]:
+            - link "My Leave" [ref=e135]:
+              - /url: "#"
+          - listitem [ref=e136] [cursor=pointer]:
+            - generic [ref=e137]:
+              - text: Entitlements
+              - generic [ref=e138]: 
+          - listitem [ref=e139] [cursor=pointer]:
+            - generic [ref=e140]:
+              - text: Reports
+              - generic [ref=e141]: 
+          - listitem [ref=e142] [cursor=pointer]:
+            - generic [ref=e143]:
+              - text: Configure
+              - generic [ref=e144]: 
+          - listitem [ref=e145] [cursor=pointer]:
+            - link "Leave List" [ref=e146]:
+              - /url: "#"
+          - listitem [ref=e147] [cursor=pointer]:
+            - link "Assign Leave" [ref=e148]:
+              - /url: "#"
+          - button "" [ref=e150] [cursor=pointer]:
+            - generic [ref=e151]: 
+  - generic [ref=e152]:
+    - generic [ref=e155]:
+      - heading "Apply Leave" [level=6] [ref=e156]
+      - separator [ref=e157]
+      - generic [ref=e158]:
+        - generic [ref=e160]:
+          - generic [ref=e162]:
+            - generic [ref=e164]: Leave Type*
+            - generic [ref=e167] [cursor=pointer]:
+              - generic [ref=e168]: US - Vacation
+              - generic [ref=e170]: 
+          - generic [ref=e172]:
+            - generic [ref=e173]:
+              - generic [ref=e174]: Leave Balance
+              - generic [ref=e175] [cursor=pointer]: 
+            - paragraph [ref=e177]: 0.00 Day(s)
+        - generic [ref=e179]:
+          - generic [ref=e181]:
+            - generic [ref=e183]: From Date*
+            - generic [ref=e186]:
+              - textbox "yyyy-dd-mm" [ref=e187]: 2025-12-1-
+              - generic [ref=e188] [cursor=pointer]: 
+            - generic [ref=e189]: Should be a valid date in yyyy-dd-mm format
+          - generic [ref=e191]:
+            - generic [ref=e193]: To Date*
+            - generic [ref=e196]:
+              - textbox "yyyy-dd-mm" [ref=e197]: 2025-12-10
+              - generic [ref=e198] [cursor=pointer]: 
+            - generic [ref=e199]: To date should be after from date
+        - generic [ref=e203]:
+          - generic [ref=e205]: Comments
+          - textbox [ref=e207]
+        - separator [ref=e208]
+        - generic [ref=e209]:
+          - paragraph [ref=e210]: "* Required"
+          - button "Apply" [ref=e211] [cursor=pointer]
+    - generic [ref=e212]:
+      - paragraph [ref=e213]: OrangeHRM OS 5.7
+      - paragraph [ref=e214]:
+        - text: © 2005 - 2025
+        - link "OrangeHRM, Inc" [ref=e215]:
+          - /url: http://www.orangehrm.com
+        - text: . All rights reserved.
+```

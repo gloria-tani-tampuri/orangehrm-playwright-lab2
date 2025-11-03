@@ -1,0 +1,95 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic:
+    - complementary [ref=e4]:
+      - navigation "Sidepanel" [ref=e5]:
+        - generic [ref=e6]:
+          - link "client brand banner" [ref=e7] [cursor=pointer]:
+            - /url: https://www.orangehrm.com/
+            - img "client brand banner" [ref=e9]
+          - text: 
+        - generic [ref=e10]:
+          - generic [ref=e11]:
+            - generic [ref=e12]:
+              - textbox "Search" [ref=e15]
+              - button "" [ref=e16] [cursor=pointer]:
+                - generic [ref=e17]: 
+            - separator [ref=e18]
+          - list [ref=e19]:
+            - listitem [ref=e20]:
+              - link "Leave" [ref=e21] [cursor=pointer]:
+                - /url: /web/index.php/leave/viewLeaveModule
+                - generic [ref=e24]: Leave
+            - listitem [ref=e25]:
+              - link "Time" [ref=e26] [cursor=pointer]:
+                - /url: /web/index.php/time/viewTimeModule
+                - generic [ref=e32]: Time
+            - listitem [ref=e33]:
+              - link "My Info" [ref=e34] [cursor=pointer]:
+                - /url: /web/index.php/pim/viewMyDetails
+                - generic [ref=e40]: My Info
+            - listitem [ref=e41]:
+              - link "Performance" [ref=e42] [cursor=pointer]:
+                - /url: /web/index.php/performance/viewPerformanceModule
+                - generic [ref=e50]: Performance
+            - listitem [ref=e51]:
+              - link "Dashboard" [ref=e52] [cursor=pointer]:
+                - /url: /web/index.php/dashboard/index
+                - generic [ref=e55]: Dashboard
+            - listitem [ref=e56]:
+              - link "Directory" [ref=e57] [cursor=pointer]:
+                - /url: /web/index.php/directory/viewDirectory
+                - generic [ref=e60]: Directory
+            - listitem [ref=e61]:
+              - link "Claim" [ref=e62] [cursor=pointer]:
+                - /url: /web/index.php/claim/viewClaimModule
+                - img [ref=e65]
+                - generic [ref=e69]: Claim
+            - listitem [ref=e70]:
+              - link "Buzz" [ref=e71] [cursor=pointer]:
+                - /url: /web/index.php/buzz/viewBuzz
+                - generic [ref=e74]: Buzz
+    - banner [ref=e75]:
+      - generic [ref=e76]:
+        - generic [ref=e77]:
+          - text: 
+          - heading "Leave" [level=6] [ref=e79]
+        - list [ref=e81]:
+          - listitem [ref=e82]:
+            - generic [ref=e83] [cursor=pointer]:
+              - img "profile picture" [ref=e84]
+              - paragraph [ref=e85]: Gloria tampuri
+              - generic [ref=e86]: 
+      - navigation "Topbar Menu" [ref=e88]:
+        - list [ref=e89]:
+          - listitem [ref=e90] [cursor=pointer]:
+            - link "Apply" [ref=e91]:
+              - /url: "#"
+          - listitem [ref=e92] [cursor=pointer]:
+            - link "My Leave" [ref=e93]:
+              - /url: "#"
+          - listitem [ref=e94] [cursor=pointer]:
+            - generic [ref=e95]:
+              - text: Entitlements
+              - generic [ref=e96]: 
+          - listitem [ref=e97] [cursor=pointer]:
+            - generic [ref=e98]:
+              - text: Reports
+              - generic [ref=e99]: 
+          - button "" [ref=e101] [cursor=pointer]:
+            - generic [ref=e102]: 
+  - generic [ref=e103]:
+    - generic [ref=e106]:
+      - heading "Apply Leave" [level=6] [ref=e107]
+      - separator [ref=e108]
+      - paragraph [ref=e109]: No Leave Types with Leave Balance
+    - generic [ref=e110]:
+      - paragraph [ref=e111]: OrangeHRM OS 5.7
+      - paragraph [ref=e112]:
+        - text: © 2005 - 2025
+        - link "OrangeHRM, Inc" [ref=e113] [cursor=pointer]:
+          - /url: http://www.orangehrm.com
+        - text: . All rights reserved.
+```
